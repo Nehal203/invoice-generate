@@ -1,0 +1,16 @@
+/*
+Theme Name: Vendor Management System
+Author: Himank
+Description: Custom vendor management theme
+Version: 1.0
+License: GPL v2 or later
+Text Domain: vendor-management
+Tags: custom-background, custom-logo, featured-images, blog
+*/
+
+.orders-grid-container {
+    display: grid;
+    grid-template-columns: 1fr 380px; 
+    gap: 0;
+    height: calc(100vh - 150px);
+}
